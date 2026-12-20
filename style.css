@@ -1,0 +1,43 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #fff8fb;
+}
+
+h1 {
+    color: #8b3a62;
+}
+
+#image {
+    width: 500px;
+    height: 300px;
+    margin: 20px auto;
+    border: 2px solid #8b3a62;
+    background-color: #f3e5ec;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+figure {
+    border: 1px solid pink;
+    padding: 10px;
+}
+
+figure:focus {
+    outline: 3px solid purple;
+}
+
+.gallery img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+}

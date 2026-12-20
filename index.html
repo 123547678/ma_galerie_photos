@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma Galerie Photos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body onload="addTabIndex()">
+
+    <h1>Ma Galerie Photos</h1>
+
+    <p>Survolez une image pour la voir en grand.</p>
+
+    <div id="image">
+        Survolez une image ou utilisez la touche Tab
+    </div>
+
+    <section class="gallery">
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()"
+                onfocus="upDate(this)" onblur="undo()">
+            <img src="flowers-7425052_960_720.jpg" alt="Une jolie fleur rose">
+            <figcaption>Fleur rose</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()"
+                onfocus="upDate(this)" onblur="undo()">
+            <img src="gorgeous-spokes-4958316_1280.jpg" alt="Un bouquet de fleurs colorées">
+            <figcaption>Bouquet de fleurs</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()"
+                onfocus="upDate(this)" onblur="undo()">
+            <img src="rose-blossom-8596626_960_720.jpg" alt="Une rose dans le jardin">
+            <figcaption>Rose</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()"
+                onfocus="upDate(this)" onblur="undo()">
+            <img src="nature-8166719_1280.png" alt="Des fleurs blanches">
+            <figcaption>Fleurs blanches</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()"
+                onfocus="upDate(this)" onblur="undo()">
+            <img src="rose-5546476_1280 (1).jpg" alt="Un champ de fleurs">
+            <figcaption>Champ de fleurs</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()"
+                onfocus="upDate(this)" onblur="undo()">
+            <img src="tulips-7148782_1280.jpg" alt="Une fleur jaune">
+            <figcaption>Fleur jaune</figcaption>
+        </figure>
+
+    </section>
+
+</body>
+</html>
